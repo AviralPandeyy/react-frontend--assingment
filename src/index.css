@@ -1,0 +1,44 @@
+body {
+  background: #f5f7fb;
+  font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+}
+.app-shell {
+  display: flex;
+  min-height: 100vh;
+}
+.sidebar {
+  width: 220px;
+  background: #0b5ed7;
+  color: white;
+  padding: 1rem;
+}
+.main {
+  flex: 1;
+  padding: 1.25rem;
+}
+.topbar {
+  background: white;
+  border-bottom: 1px solid #e6e9ef;
+  padding: 0.5rem 1rem;
+}
+.widget-card {
+  border-radius: 12px;
+  box-shadow: 0 6px 18px rgba(36, 59, 85, 0.06);
+  background: white;
+  padding: 1rem;
+}
+.sidebar .nav-link {
+  color: rgba(255,255,255,0.95);
+  margin-bottom: 0.25rem;
+  padding: 0.5rem 0.5rem;
+  border-radius: 8px;
+}
+.sidebar .nav-link.active {
+  background: rgba(255,255,255,0.12);
+}
+.table-wrap {
+  background: white;
+  padding: 1rem;
+  border-radius: 10px;
+  box-shadow: 0 6px 18px rgba(36,59,85,0.06);
+}
